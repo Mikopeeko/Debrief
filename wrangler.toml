@@ -20,7 +20,7 @@ routes = [
 # Patch notes to Discord: every 10 minutes the Worker checks for a new Patch notes day and posts it to #patch-notes
 # (needs the DISCORD_PATCH_WEBHOOK secret, set in Cloudflare). DEBRIEF_KV remembers the last day announced.
 [triggers]
-crons = ["*/10 * * * *"] # (the one-minute run and every Discord job belong to the Discord helper's own Worker now: wrangler.bot.toml)
+crons = [] # PAUSED Dec 1 (Flex: "pause all automated functions"); to resume: crons = ["*/10 * * * *"] # (the one-minute run and every Discord job belong to the Discord helper's own Worker now: wrangler.bot.toml)
 
 # The Discord bot (the instant @Claudette listener and every Discord job) lives in its own Worker, "debrief-discord" (wrangler.bot.toml, Oct 26):
 # Cloudflare makes no practice links for a Worker that has a Durable Object. This Worker passes Discord's calls on to it (BOT), and hands it the

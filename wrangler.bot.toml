@@ -11,7 +11,7 @@ preview_urls = false
 keep_vars = true
 
 [triggers]
-crons = ["*/10 * * * *", "* * * * *"] # (every ten minutes: all the Discord jobs; every other minute: the tag check and the quick bug sync)
+crons = [] # PAUSED Dec 1 (Flex: "pause all automated functions"); to resume: crons = ["*/10 * * * *", "* * * * *"] # (every ten minutes: all the Discord jobs; every other minute: the tag check and the quick bug sync)
 
 [[durable_objects.bindings]]
 name = "GATEWAY"
